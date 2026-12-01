@@ -1,6 +1,6 @@
 {
   inputs = {
-    nixpkgs.url = "nixpkgs/nixos-26.05";
+    nixpkgs.url = "nixpkgs/nixos-26.11";
     flake-parts.url = "github:hercules-ci/flake-parts";
 
     rocq-utils = {
@@ -62,4 +62,14 @@
           );
         };
     };
+
+  nixConfig = {
+    extra-substituters = [
+      "https://134.158.74.151.nip.io/SMTCoq"
+    ];
+
+    extra-trusted-public-keys = [
+      "SMTCoq:j3OQrvLIOhlgIjiXFTGzL5uCewrWi3whQHa6e6AjZLc"
+    ];
+  };
 }
