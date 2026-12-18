@@ -14,17 +14,13 @@
 
 let
   micromega-plugin' = lib.overrideRocqDerivation rec {
-    version = "1.1.1";
-    release.${version}.hash = "sha256-TIUbrMRoPkLx3QcBGTAEdnzqt4HcKOHaQwJWUtBXUQA";
+    version = "1.1.2";
+    release.${version}.hash = "sha512-7748ecf4d82be9f5596d3910412e430ab971faec6bfbf2c059af7800d24d87cf5cffe3e2f167c130c429532a6d52685d898c2a3c3c76176703e90f48f97df917";
   } micromega-plugin;
 
   pinned = {
     hierarchy-builder = hierarchy-builder.override {
-      version = "1.10.3";
-    };
-
-    micromega-plugin = micromega-plugin'.override {
-      version = "1.1.0";
+      version = "1.10.4";
     };
 
     mathcomp = mathcomp.override {
